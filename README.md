@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Camila Allves 
 
-31 anos, casada & mãe. 
+32 anos, casada & mãe. 
 
 Contadora por formação, curiosa por natureza e apaixonada por tecnologia. Encontrei na área de dados uma forma de unir minha experiência com números, meu raciocínio analítico e minha vontade constante de aprender e resolver problemas.
 
